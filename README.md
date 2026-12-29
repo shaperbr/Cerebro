@@ -56,3 +56,7 @@ uma citação por código, sem depender do modelo.
 - [ ] Verificação das citações
 - [ ] Conjunto de avaliação com gabarito
 - [ ] Interface web, resumos e tags
+
+## Licença
+
+[MIT](LICENSE)
